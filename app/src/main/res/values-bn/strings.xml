@@ -167,7 +167,7 @@
     <string name="unknown">অজানা</string>
     <string name="licensed">লাইসেন্সকৃত</string>
     <string name="author">লেখক</string>
-    <string name="artist">চিত্রকর</string>
+    <string name="artist">শিল্পী</string>
     <string name="status">স্থিতি</string>
     <string name="chapter_">অধ্যায় %1$s</string>
     <string name="downloading">ডাউনলোড হচ্ছে</string>
@@ -383,8 +383,8 @@
     <string name="migration_sources_changed">স্থানান্তর উৎস পরিবর্তন করা হয়েছে</string>
     <string name="clear_cached_covers_non_library">লাইব্রেরিতে নেই ক্যাশেড কভারগুলো পরিষ্কার করুন</string>
     <string name="disable_if_issues_with_updating">আপনি যদি আপনার লাইব্রেরিটি আপডেট বা পুনরুদ্ধার করতে সমস্যা অনুভব করছেন তবে এটি অক্ষম করুন</string>
-    <string name="no_folders_to_cleanup">পরিষ্কার করার জন্য কোনো ফোল্ডার নেই</string>
-    <string name="starting_cleanup">ক্লিনআপ শুরু হচ্ছে</string>
+    <string name="no_folders_to_cleanup">পরিষ্কার করার মতো কোনো ফোল্ডার নেই</string>
+    <string name="starting_cleanup">পরিষ্কার শুরু হচ্ছে</string>
     <string name="clean_read_manga_not_in_library">লাইব্রেরিতে নেই মঙ্গা পরিষ্কার করুন</string>
     <string name="restore_error">ব্যাকআপ পুনরুদ্ধার করতে ব্যর্থ হয়েছে</string>
     <string name="white_theme">পুরো সাদা</string>
@@ -408,7 +408,7 @@
     <string name="source_not_installed">উৎস ইনস্টল করা হয়নি</string>
     <string name="remember_this_choice">এই বাছাইটি মনে রাখবেন</string>
     <string name="reset_cover">কভার রিসেট করুন</string>
-    <string name="reset_tags">ট্যাগগুলো রিসেট কর</string>
+    <string name="reset_tags">ট্যাগ রিসেট করুন</string>
     <string name="clear_tags">ট্যাগ গুলো মুছে ফেল</string>
     <string name="hide_chapter_titles">অধ্যায়ের শিরোনামগুলো লুকান</string>
     <string name="show_unread_chapters">অপঠিত অধ্যায়গুলো প্রদর্শন করুন</string>
@@ -464,7 +464,7 @@
     <string name="tap_library_to_show_filters">ফিল্টারগুলো দেখানোর জন্য লাইব্রেরি আইকনটিতে চাপুন</string>
     <string name="hide_start_reading_button">পড়া শুরু করুন বোতামটি লুকান</string>
     <string name="drag_and_drop">টেনে আনুন এবং ছাড়ুন</string>
-    <string name="ungrouped">গ্রুপহীন</string>
+    <string name="ungrouped">গ্রুপবিহীন</string>
     <string name="read_progress">পড়ার অগ্রগতি</string>
     <string name="_unread">%d অপঠিত</string>
     <string name="reorder_filters">ফিল্টারগুলো পুনর্বিন্যাস করুন</string>
@@ -609,8 +609,8 @@
     <string name="show_reset_history_button">রিসেট ইতিহাস বাটন দেখান</string>
     <string name="extensions_miui_warning">এক্সটেনশন ইনস্টল করতে MIUI অপ্টিমাইজেশান অক্ষম করা আবশ্যক।</string>
     <string name="update_all">সব আপডেট কর</string>
-    <string name="invert_double_pages">ডাবল পেজ উল্টাও</string>
-    <string name="automatic_orientation">স্বয়ংক্রিয় (অভিযোজনের উপর ভিত্তি করে)</string>
+    <string name="invert_double_pages">দুই পৃষ্ঠা উল্টে দিন</string>
+    <string name="automatic_orientation">স্বয়ংক্রিয় (ওরিয়েন্টেশন অনুযায়ী)</string>
     <string name="custom_manga_info">কাস্টম মাঙ্গা তথ্য</string>
     <string name="cannot_remove_tracking_while_offline">অফলাইনে থাকাকালীন %1$s থেকে ট্র্যাকার সরানো যাবে না</string>
     <string name="no_chapters_found_for_migration">কোন অধ্যায় পাওয়া যায়নি, এই মাঙ্গা মাইগ্রেশনের জন্য ব্যবহার করা যাবে না</string>
@@ -635,8 +635,8 @@
     <string name="search_globally">বিশ্বব্যাপী \"%1$s\" অনুসন্ধান কর</string>
     <string name="beta">বেটা</string>
     <string name="shift_double_pages">ডাবল পেজ শিফট কর</string>
-    <string name="double_pages">ডাবল পেজ</string>
-    <string name="not_tracked">ট্র্যাক করা নয়</string>
+    <string name="double_pages">দুই পৃষ্ঠা</string>
+    <string name="not_tracked">ট্র্যাক করা হয়নি</string>
     <string name="show_outline_around_covers">কভারের চারপাশে রূপরেখা দেখাও</string>
     <string name="grid_size">গ্রিড সাইজ</string>
     <string name="_per_row">প্রতি সারি %d</string>
@@ -651,7 +651,7 @@
     <string name="display_as">প্রদর্শন</string>
     <string name="hide_category_hopper">ক্যাটাগরি হপার লুকাও</string>
     <string name="search_suggestions">অনুসন্ধান পরামর্শ</string>
-    <string name="tracking_status">ট্র্যাকিং স্ট্যাটাস</string>
+    <string name="tracking_status">ট্র্যাকিং অবস্থা</string>
     <string name="when_sorting_ignore_articles">বর্ণানুক্রমিকভাবে সাজানোর সময়, সিরিজ শিরোনামের শুরুতে নিবন্ধগুলি (a, an, the) উপেক্ষা করে সাজাও</string>
     <string name="expand_collapse_all_categories">সমস্ত বিভাগ প্রসারিত/সঙ্কুচিত কর</string>
     <string name="display_options">প্রদর্শনের বিকল্পগুলি</string>
@@ -672,7 +672,7 @@
     <string name="filter_languages">ভাষা ফিল্টার কর</string>
     <string name="some_extensions_may_prompt">কিছু এক্সটেনশন এখনও প্রথমে ইনস্টল করার অনুরোধ জানাতে পারে।</string>
     <string name="reader_settings">পাঠক সেটিংস</string>
-    <string name="add_tag">ট্যাগ যোগ কর</string>
+    <string name="add_tag">ট্যাগ যোগ করুন</string>
     <string name="filter_groups">স্ক্যানলেটরের গ্রুপ ফিল্টার কর</string>
     <string name="select_an_entry">একটি এন্ট্রি নির্বাচন কর</string>
     <plurals name="deleted_chapters">
@@ -706,12 +706,12 @@
     <string name="delete_old_covers_in_library_used_">আপনার লাইব্রেরিতে মাঙ্গার পুরানো এবং অব্যবহৃত ক্যাশে করা কভারগুলি মুছুন যা আপডেট করা হয়েছে। \nবর্তমানে ব্যবহার করছে: %1$s</string>
     <string name="default_behavior">ডিফল্ট আচরণ</string>
     <string name="by_default_side_nav_info">ডিফল্টরূপে, ল্যান্ডস্কেপে থাকাকালীন নির্দিষ্ট ফোন এবং ছোট ট্যাবলেটগুলির জন্য সাইড নেভিগেশন ব্যবহার করা হয় এবং সর্বদা বড় ট্যাবলেটগুলিতে দেখায়</string>
-    <string name="clean_up_downloaded_chapters">ডাউনলোড করা অধ্যায়গুলি পরিষ্কার কর</string>
-    <string name="clean_orphaned_downloads">পরিচ্ছন্ন অরফান</string>
-    <string name="clean_read_downloads">পরিচ্ছন্ন পঠিত</string>
+    <string name="clean_up_downloaded_chapters">ডাউনলোড করা অধ্যায় পরিষ্কার করুন</string>
+    <string name="clean_orphaned_downloads">অনাথ ফাইল পরিষ্কার করুন</string>
+    <string name="clean_read_downloads">পড়াগুলো পরিষ্কার করুন</string>
     <plurals name="cleanup_done">
-        <item quantity="one">পরিষ্কার করা হয়েছে। %d ফোল্ডার সরানো হয়েছে</item>
-        <item quantity="other">পরিষ্কার করা হয়েছে। %d টা ফোল্ডার সরানো হয়েছে</item>
+        <item quantity="one">পরিষ্কার সম্পন্ন হয়েছে। %dটি ফোল্ডার সরানো হয়েছে</item>
+        <item quantity="other">পরিষ্কার সম্পন্ন হয়েছে। %dটি ফোল্ডার সরানো হয়েছে</item>
     </plurals>
     <string name="delete_all_covers__not_in_library_used_">আপনার লাইব্রেরিতে না থাকা ক্যাশে থাকা সমস্ত কভার মুছুন
 \nবর্তমানে ব্যবহার করছে: %1$s</string>
@@ -761,8 +761,8 @@
     <string name="crop_borders_webtoon">সীমানা ক্রপ কর (ওয়েবটুন)</string>
     <string name="remove_crop">ক্রপ সরাও</string>
     <string name="split_double_pages">দ্বিগুণ পৃষ্ঠা বিভক্ত করুন</string>
-    <string name="single_page">এক পাতা</string>
-    <string name="page_layout">পৃষ্ঠা বিন্যাস</string>
+    <string name="single_page">এক পৃষ্ঠা</string>
+    <string name="page_layout">পৃষ্ঠার বিন্যাস</string>
     <string name="horizontally">অনুভূমিকভাবে</string>
     <string name="vertically">উল্লম্বভাবে</string>
     <string name="both_axes">উভয় অক্ষ</string>
@@ -771,7 +771,7 @@
     <string name="start_past_cutout">অতীত কাটআউট শুরু কর</string>
     <string name="ignore_cutout_areas">কাটআউট এলাকা উপেক্ষা কর</string>
     <string name="cutout_behavior_only_applies">কাটআউট এলাকার আচরণ শুধুমাত্র নির্দিষ্ট স্কেলের প্রকারের সাথে প্রতিকৃতি মোডে প্রযোজ্য</string>
-    <string name="automatic_can_still_switch">স্বয়ংক্রিয় পৃষ্ঠা বিন্যাস ব্যবহার করার সময়, আপনি এখনও এই সেটিং ওভাররাইড না করে পড়ার সময় লেআউটগুলির মধ্যে স্যুইচ করতে পারেন</string>
+    <string name="automatic_can_still_switch">স্বয়ংক্রিয় পৃষ্ঠা বিন্যাস ব্যবহারের সময়ও এই সেটিং পরিবর্তন না করে পড়ার মাঝে বিন্যাস বদলাতে পারবেন</string>
     <string name="show_on_long_press">দীর্ঘ প্রেসে দেখও</string>
     <plurals name="pages_plural">
         <item quantity="one">%1$dটা পৃষ্ঠা</item>
@@ -782,7 +782,7 @@
     <string name="remove_x_from_service_and_add_y">%2$s থেকে %1$s সরান এবং %3$s যোগ কর</string>
     <string name="keep_both_on_service">উভয়কেই %1$s-এ রাখো এবং শুধুমাত্র স্থানীয়ভাবে প্রতিস্থাপন করুন</string>
     <string name="use_suggested_date">প্রস্তাবিত তারিখ ব্যবহার কর</string>
-    <string name="migration">মাইগ্রেশন</string>
+    <string name="migration">স্থানান্তর</string>
     <string name="skip_pre_migration">প্রি-মাইগ্রেশন এড়িয়ে যাও</string>
     <string name="data_to_include_in_migration">মাইগ্রেশনে অন্তর্ভুক্ত ডেটা</string>
     <string name="include_extra_search_parameter">অনুসন্ধান করার সময় অতিরিক্ত অনুসন্ধান পরামিতি অন্তর্ভুক্ত কর</string>
@@ -815,7 +815,7 @@
     <string name="restore_in_progress">পুনরুদ্ধার ইতিমধ্যেই চলছে</string>
     <string name="force_download_cache_refresh">ডাউনলোড ক্যাশ রিফ্রেশ কর</string>
     <string name="data_management">ডাটা ব্যাবস্থাপনা</string>
-    <string name="delete_unused_chapters">অস্তিত্বহীন, আংশিকভাবে ডাউনলোড করা এবং অধ্যায় ফোল্ডারগুলিকে মুছুন</string>
+    <string name="delete_unused_chapters">অস্তিত্বহীন, আংশিক ডাউনলোড করা এবং পড়া অধ্যায়ের ফোল্ডার মুছুন</string>
     <string name="clean_up_cached_covers">ক্যাশে করা কভারগুলি পরিষ্কার কর</string>
     <string name="auto_update_extensions">স্বয়ংক্রিয় আপডেট এক্সটেনশন</string>
     <string name="notify_extension_updated">বিজ্ঞপ্তি এক্সটেনশন আপডেট করা হয়েছে</string>
@@ -987,4 +987,8 @@
     <string name="by_week">সপ্তাহ অনুসারে</string>
     <string name="ext_installer_summary">অ্যান্ড্রয়েড ১২ এর অধীন ডিভাইসের জন্য ব্যবহারকারী অনুরোধন ছাড়াই এক্সটেনশান ইনস্টল করতে এবং স্বয়ংক্রিয় আপডেট সক্ষম করতে দেয়</string>
     <string name="by_day">দিন অনুসারে</string>
+    <plurals name="num_pages">
+        <item quantity="one">%1$dটি পৃষ্ঠা</item>
+        <item quantity="other">%1$dটি পৃষ্ঠা</item>
+    </plurals>
 </resources>
