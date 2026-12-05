@@ -1015,4 +1015,5 @@
         <item quantity="other">%1$d페이지</item>
     </plurals>
     <string name="crash_screen_title">앗!</string>
+    <string name="tracked_privately">비공개 트래킹됨</string>
 </resources>
