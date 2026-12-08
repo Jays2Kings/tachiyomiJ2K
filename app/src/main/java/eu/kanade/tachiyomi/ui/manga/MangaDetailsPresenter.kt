@@ -712,14 +712,12 @@ class MangaDetailsPresenter(
     }
 
     fun setScanlatorFilter(filteredScanlators: Set<String>) {
-        val manga = manga
+        val selected = filteredScanlators.intersect(allChapterScanlators)
         manga.filtered_scanlators =
-            if (filteredScanlators.size == allChapterScanlators.size ||
-                filteredScanlators.isEmpty()
-            ) {
+            if (selected.isEmpty() || selected.size == allChapterScanlators.size) {
                 null
             } else {
-                ChapterUtil.getScanlatorString(filteredScanlators)
+                ChapterUtil.getScanlatorString(selected)
             }
         db.updateMangaFilteredScanlators(manga).executeAsBlocking()
         asyncUpdateMangaAndChapters()
