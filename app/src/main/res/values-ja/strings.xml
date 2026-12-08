@@ -245,7 +245,7 @@
     <string name="clear_cookies">Cookie を削除</string>
     <string name="cookies_cleared">Cookie を削除しました</string>
     <string name="clear_database_confirmation">データベースをクリアしてもよろしいですか？ライブラリにない項目の読んだ章と読書進捗はすべて失われます</string>
-    <string name="clear_database_completed">エントリーを削除しました</string>
+    <string name="clear_database_completed">作品を削除しました</string>
     <string name="updates_tracking_details">同期サービスでステータス、評価と最後に読んだ章を更新します</string>
     <string name="disable_battery_optimization">バッテリー最適化を無効にする</string>
     <string name="battery_optimization_disabled">バッテリー最適化は既に無効です</string>
@@ -858,7 +858,7 @@
     <string name="ascending">昇順</string>
     <string name="date">日付</string>
     <string name="descending">降順</string>
-    <string name="clear_database_source_item_count">データベース内に %1$d 件のライブラリにない項目があります</string>
+    <string name="clear_database_source_item_count">データベース内にライブラリ未登録の作品が %1$d 件あります</string>
     <string name="database_clean">データベースクリーンアップ</string>
     <string name="confirm_manga_add_duplicate">同じ名前で異なるソース（%1$s）の項目はすでにライブラリに存在します。
 \n
@@ -896,7 +896,7 @@
     <string name="backup_info">バックアップの自動作成は強く推奨されます。ほかの場所にもコピーを保管してください。</string>
     <string name="pref_manage_notifications">通知設定</string>
     <string name="battery_not_low">バッテリー残量が低くない</string>
-    <string name="secure_screen_summary">セキュア画面は、アプリ切り替え時にアプリのコンテンツを非表示にし、スクリーンショットをブロックします</string>
+    <string name="secure_screen_summary">セキュア画面は、アプリ切り替え時にアプリの内容を非表示にし、スクリーンショットを禁止します</string>
     <plurals name="next_unread_chapters">
         <item quantity="other">次の未読の %d 章</item>
     </plurals>
@@ -905,7 +905,7 @@
     <string name="download_ahead_info">現在のと次の章は既にダウンロード済みの場合のみ、そしてライブラリの項目にのみ有効です</string>
     <string name="learn_why">原因を表示</string>
     <string name="pref_highest">最高</string>
-    <string name="pref_hide_threshold">メニューを自動非表示するスクロール量</string>
+    <string name="pref_hide_threshold">スクロール時にメニューを自動で非表示にする感度</string>
     <string name="pref_high">高い</string>
     <string name="pref_low">低い</string>
     <string name="pref_lowest">最低</string>
@@ -925,7 +925,7 @@
     <string name="user_agent_string">デフォルトのユーザーエージェント文字列</string>
     <string name="language_requires_app_restart">言語によっては、正しく表示するためにアプリの再起動が必要になる場合があります</string>
     <string name="loader_rar5_error">RARv5 形式はサポートされていません</string>
-    <string name="clear_db_exclude_read">既読の章がある項目を保留</string>
+    <string name="clear_db_exclude_read">既読の章がある作品を残す</string>
     <string name="all_read_manga">すべての既読のシリーズ</string>
     <string name="auto_download_while_reading">読書中に自動でダウンロード</string>
     <string name="downloaded_chapters">ダウンロードした章の数</string>
@@ -1020,7 +1020,7 @@
     <string name="search_fewer_than">未満</string>
     <string name="search_after">後</string>
     <string name="search_before">前</string>
-    <string name="pref_mark_duplicate_read_chapter_read">重複する既読章を既読としてマークする</string>
+    <string name="pref_mark_duplicate_read_chapter_read">既読の章と重複する章も既読にする</string>
     <string name="pref_mark_duplicate_read_chapter_read_existing">章の読了後</string>
     <string name="pref_mark_duplicate_read_chapter_read_new">新章取得後</string>
     <string name="duplicate_in_library">重複</string>
