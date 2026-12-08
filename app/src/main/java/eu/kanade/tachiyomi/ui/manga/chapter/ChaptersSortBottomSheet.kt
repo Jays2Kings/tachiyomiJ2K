@@ -173,6 +173,7 @@ class ChaptersSortBottomSheet(
                 (
                     presenter.manga.filtered_scanlators
                         ?.let { ChapterUtil.getScanlators(it) }
+                        ?.filter { it in scanlators }
                         ?.toMutableSet()
                         ?: mutableSetOf()
                 )
@@ -197,6 +198,7 @@ class ChaptersSortBottomSheet(
                 }.show()
                 .apply {
                     alertDialog = this
+                    getButton(BUTTON_POSITIVE)?.isEnabled = scanlators.size != filteredScanlators.size
                     setOnCancelListener { alertDialog = null }
                     setOnDismissListener { alertDialog = null }
                 }
