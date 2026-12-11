@@ -336,7 +336,7 @@
     <string name="removed_bookmark">お気に入りを削除しました</string>
     <string name="library_search_hint">タイトル、タグまたはソースを検索</string>
     <string name="updating_">%1$s を更新中</string>
-    <string name="tracking_status">ステータスの追跡</string>
+    <string name="tracking_status">同期ステータス</string>
     <string name="series_type">シリーズタイプ</string>
     <string name="read_progress">読書の進捗状況</string>
     <string name="search_globally">「%1$s」をグローバルに検索する</string>
@@ -406,7 +406,7 @@
     <string name="whats_new_this_release">このリリースの更新情報</string>
     <string name="username_must_not_be_blank">ユーザー名またはパスワードを空白にすることはできません</string>
     <string name="refresh_library_metadata">ライブラリのメタデータを更新</string>
-    <string name="invert_double_pages">見開きページを反転</string>
+    <string name="invert_double_pages">見開き表示の左右を入れ替え</string>
     <string name="beta">ベータ</string>
     <string name="show_read_chapters_all">「グループ別」と「すべて」で既読の章を表示</string>
     <string name="category_cannot_be_blank">カテゴリー名を空白にすることはできません</string>
@@ -474,8 +474,8 @@
     <string name="page_preload_amount">プリロードするページの数</string>
     <string name="sort_by">ソート順</string>
     <string name="preview">プレビュー</string>
-    <string name="single_page">単ページ</string>
-    <string name="double_pages">見開きページ</string>
+    <string name="single_page">1ページ表示</string>
+    <string name="double_pages">見開き表示</string>
     <string name="page_layout">ページレイアウト</string>
     <string name="shift_one_page_over">1ページずらす</string>
     <string name="no_pages_found">ページが見つかりません</string>
@@ -521,11 +521,11 @@
     <plurals name="cleanup_done">
         <item quantity="other">クリーンアップが完了しました。%d 個のフォルダーを消去しました</item>
     </plurals>
-    <string name="no_folders_to_cleanup">クリーンアップするフォルダーがありません</string>
-    <string name="starting_cleanup">クリーンアップを開始中</string>
+    <string name="no_folders_to_cleanup">削除対象のフォルダーがありません</string>
+    <string name="starting_cleanup">不要なダウンロードの削除を開始</string>
     <string name="download_unread">未読をダウンロード</string>
     <string name="clear_filters">フィルターをクリア</string>
-    <string name="clean_up_downloaded_chapters">ダウンロードした章をクリーンアップ</string>
+    <string name="clean_up_downloaded_chapters">不要なダウンロードを削除</string>
     <string name="delete_downloaded_if_removed_online">ソースがオンラインの章を消去していた場合、ダウンロードした章を削除します</string>
     <string name="delete_removed_chapters">消去された章を削除</string>
     <string name="source_not_installed">ソースがインストールされていません</string>
@@ -574,7 +574,7 @@
     <string name="move_dynamic_to_bottom">折りたたまれた動的カテゴリーを一番下に移動</string>
     <string name="selection">選択</string>
     <string name="manage_whats_downloading">ダウンロードを管理する</string>
-    <string name="delete_unused_chapters">存在しないか、部分的にダウンロードされているか、既読の章のフォルダーを削除します</string>
+    <string name="delete_unused_chapters">対応する章が存在しないフォルダー、ダウンロードが途中の章のフォルダー、既読の章のフォルダーを削除します</string>
     <string name="pauses_reading_history">読書履歴を一時停止します</string>
     <string name="want_to_read">読みたい</string>
     <string name="must_be_in_library_to_edit">編集するには、項目をライブラリに追加してください</string>
@@ -629,7 +629,7 @@
     <string name="match_enabled_sources">有効化したソースにマッチ</string>
     <string name="match_pinned_sources">ピン留めしたソースにマッチ</string>
     <string name="to_show_again_setting_sources">この画面を再度表示するには、「設定 -&gt; ソース」に進んでください。</string>
-    <string name="automatic_can_still_switch">自動ページレイアウトを使用している場合でも、この設定を上書きせずに、読書中にレイアウトを切り替えることができます</string>
+    <string name="automatic_can_still_switch">自動設定を変更することなく、閲覧中にページレイアウトを一時的に切り替えられます</string>
     <string name="cutout_behavior_only_applies">カットアウト領域の動作は、特定のスケールタイプの縦向きモードでのみ適用されます</string>
     <string name="reset_all_chapters_for_this_">この %1$s のすべての章をリセットします</string>
     <string name="this_will_remove_the_read_date_for_x_question">「%1$s」の読書日時を本当に削除してもよろしいですか？</string>
@@ -644,7 +644,7 @@
     <string name="data_to_include_in_migration">移行に含めるデータ</string>
     <string name="search_parameter_eg">検索パラメータ（例：language:english）</string>
     <string name="include_extra_search_parameter">検索時に追加の検索パラメータを含める</string>
-    <string name="automatic_orientation">自動（向きに基づく）</string>
+    <string name="automatic_orientation">自動（画面の向きに応じて）</string>
     <string name="pad_cutout_areas">カットアウト領域を埋める</string>
     <string name="both_axes">両方の軸</string>
     <string name="vertically">垂直方向</string>
@@ -705,7 +705,7 @@
     <string name="certain_buttons_can_be_found">ここで無効にしたいくつかのボタンは他の場所で見つけることができます</string>
     <string name="start_past_cutout">カットアウト領域外から描画</string>
     <string name="migrating_to">移行先</string>
-    <string name="not_tracked">未追跡</string>
+    <string name="not_tracked">未同期</string>
     <string name="app_shortcuts">アプリショートカット</string>
     <string name="mark_range_as_unread">選択範囲の章を未読にする</string>
     <string name="mark_range_as_read">選択範囲の章を既読にする</string>
