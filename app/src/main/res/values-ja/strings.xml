@@ -74,7 +74,7 @@
     <string name="installed">インストール済み</string>
     <string name="trust">信頼できる</string>
     <string name="uninstall">アンインストール</string>
-    <string name="untrusted_extension">信頼できない拡張機能</string>
+    <string name="untrusted_extension">未信頼の拡張機能</string>
     <string name="version_">バージョン：%1$s</string>
     <string name="language_">言語： %1$s</string>
     <string name="fullscreen">フルスクリーン</string>
@@ -88,9 +88,9 @@
     <string name="background_color">背景色</string>
     <string name="white">白</string>
     <string name="black">ブラック</string>
-    <string name="left_to_right_viewer">左から右</string>
-    <string name="right_to_left_viewer">右から左</string>
-    <string name="vertical_viewer">縦反転</string>
+    <string name="left_to_right_viewer">ページ送り（左から右）</string>
+    <string name="right_to_left_viewer">ページ送り（右から左）</string>
+    <string name="vertical_viewer">ページ送り（上から下）</string>
     <string name="webtoon">Webtoon</string>
     <string name="scale_type">スケールの種類</string>
     <string name="fit_screen">フィット画面</string>
@@ -152,13 +152,13 @@
     <string name="unknown">不明</string>
     <string name="licensed">ライセンス済み</string>
     <string name="completed">完結済み</string>
-    <string name="lock_with_biometrics">アンロックを必要とする</string>
-    <string name="lock_when_idle">アイドル時にロック</string>
+    <string name="lock_with_biometrics">アプリロックを有効にする</string>
+    <string name="lock_when_idle">アプリを使用していないときにロック</string>
     <string name="chapter_">第 %1$s 章</string>
     <string name="failed_to_update_cover">表紙の更新に失敗しました</string>
     <string name="services">サービス</string>
     <string name="reading">読書中</string>
-    <string name="dropped">放棄済み</string>
+    <string name="dropped">読書中止</string>
     <string name="on_hold">保留中</string>
     <string name="plan_to_read">読む予定</string>
     <string name="paused">一時停止</string>
@@ -168,7 +168,7 @@
     <string name="started">開始済み</string>
     <string name="type">タイプ</string>
     <string name="refresh_tracking">追跡を更新</string>
-    <string name="add_tracking">追跡を追加</string>
+    <string name="add_tracking">トラッカーに登録</string>
     <string name="migrate">移行</string>
     <string name="copy_value">コピー</string>
     <string name="reader">ビューア</string>
@@ -189,11 +189,11 @@
     <string name="global_search">グローバル検索…</string>
     <string name="latest">最近の更新</string>
     <string name="browse">ブラウズ</string>
-    <string name="local_source_help_guide">ローカルソースガイド</string>
+    <string name="local_source_help_guide">ローカル ソース ガイド</string>
     <string name="check_site_in_web">WebView でウェブサイトを確認</string>
     <string name="obsolete">廃止済み</string>
     <string name="untrusted_extension_message">悪意のある拡張機能は、保存されているログイン認証情報を読み取ったり、任意のコードを実行したりする可能性があります。\n\nこの拡張機能を信頼することで、あなたはこれらのリスクを受け入れることになります。</string>
-    <string name="obsolete_extension_message">この拡張機能はどのストアにも関連付けられていません。アップデートは提供されず、正常に動作しない可能性があり、アプリに問題を引き起こす可能性があります。アンインストールすることをお勧めします。</string>
+    <string name="obsolete_extension_message">この拡張機能はどのストアにも関連付けられていません。更新されず、正常に動作しなかったり、アプリに問題が発生したりする可能性があります。アンインストールをお勧めします。</string>
     <plurals name="extension_updates_available">
         <item quantity="other">%d 件の拡張機能の更新が利用可能です</item>
     </plurals>
@@ -225,14 +225,14 @@
     <string name="unpin">ピン留めを外す</string>
     <string name="view_chapters">章を見る</string>
     <string name="always_show_chapter_transition">章の間の遷移エフェクトを常に表示</string>
-    <string name="pref_webtoon_side_padding">余白</string>
+    <string name="pref_webtoon_side_padding">左右の余白</string>
     <string name="chapters_">第 %1$s 章</string>
     <string name="added_to_library">ライブラリに追加しました</string>
     <string name="removed_from_library">ライブラリから削除されました</string>
     <string name="source_not_installed_">未インストールのソース：%1$s</string>
     <string name="remove_from_library">ライブラリから削除</string>
     <string name="date_format">日付形式</string>
-    <string name="secure_screen">セキュア画面</string>
+    <string name="secure_screen">画面保護</string>
     <string name="security">セキュリティ</string>
     <string name="backup_failed">バックアップできませんでした</string>
     <string name="restore_completed">復元が完了しました</string>
@@ -245,10 +245,10 @@
     <string name="clear_cookies">Cookie を削除</string>
     <string name="cookies_cleared">Cookie を削除しました</string>
     <string name="clear_database_confirmation">データベースをクリアしてもよろしいですか？ライブラリにない項目の読んだ章と読書進捗はすべて失われます</string>
-    <string name="clear_database_completed">エントリーを削除しました</string>
+    <string name="clear_database_completed">作品を削除しました</string>
     <string name="updates_tracking_details">同期サービスでステータス、評価と最後に読んだ章を更新します</string>
     <string name="disable_battery_optimization">バッテリー最適化を無効にする</string>
-    <string name="battery_optimization_disabled">バッテリー最適化は既に無効です</string>
+    <string name="battery_optimization_disabled">既にバッテリー最適化の対象外です</string>
     <string name="check_for_extension_updates">拡張機能の更新を確認</string>
     <string name="helps_fix_bugs">バグの修正などに役立ちます。個人情報を送信しません</string>
     <string name="website">ウェブサイト</string>
@@ -303,7 +303,7 @@
     <string name="unlock">アンロック</string>
     <string name="unlock_library">ライブラリへのアクセスをアンロック</string>
     <string name="unknown_status">ステータス不明</string>
-    <string name="artist">アーティスト</string>
+    <string name="artist">作画</string>
     <string name="in_progress">読書中</string>
     <string name="not_started">未開始</string>
     <string name="comic">コミック</string>
@@ -336,7 +336,7 @@
     <string name="removed_bookmark">お気に入りを削除しました</string>
     <string name="library_search_hint">タイトル、タグまたはソースを検索</string>
     <string name="updating_">%1$s を更新中</string>
-    <string name="tracking_status">ステータスの追跡</string>
+    <string name="tracking_status">同期ステータス</string>
     <string name="series_type">シリーズタイプ</string>
     <string name="read_progress">読書の進捗状況</string>
     <string name="search_globally">「%1$s」をグローバルに検索する</string>
@@ -372,7 +372,7 @@
     <string name="default_reading_mode">既定のビューアモード</string>
     <string name="l_nav">L 形</string>
     <string name="kindlish_nav">Kindle スタイル</string>
-    <string name="edge_nav">角</string>
+    <string name="edge_nav">端</string>
     <string name="right_and_left_nav">右と左</string>
     <string name="invert_tapping">タップでのページめくりを反転</string>
     <string name="none">なし</string>
@@ -406,7 +406,7 @@
     <string name="whats_new_this_release">このリリースの更新情報</string>
     <string name="username_must_not_be_blank">ユーザー名またはパスワードを空白にすることはできません</string>
     <string name="refresh_library_metadata">ライブラリのメタデータを更新</string>
-    <string name="invert_double_pages">見開きページを反転</string>
+    <string name="invert_double_pages">見開き表示の左右を入れ替え</string>
     <string name="beta">ベータ</string>
     <string name="show_read_chapters_all">「グループ別」と「すべて」で既読の章を表示</string>
     <string name="category_cannot_be_blank">カテゴリー名を空白にすることはできません</string>
@@ -474,8 +474,8 @@
     <string name="page_preload_amount">プリロードするページの数</string>
     <string name="sort_by">ソート順</string>
     <string name="preview">プレビュー</string>
-    <string name="single_page">単ページ</string>
-    <string name="double_pages">見開きページ</string>
+    <string name="single_page">1ページ表示</string>
+    <string name="double_pages">見開き表示</string>
     <string name="page_layout">ページレイアウト</string>
     <string name="shift_one_page_over">1ページずらす</string>
     <string name="no_pages_found">ページが見つかりません</string>
@@ -521,11 +521,11 @@
     <plurals name="cleanup_done">
         <item quantity="other">クリーンアップが完了しました。%d 個のフォルダーを消去しました</item>
     </plurals>
-    <string name="no_folders_to_cleanup">クリーンアップするフォルダーがありません</string>
-    <string name="starting_cleanup">クリーンアップを開始中</string>
+    <string name="no_folders_to_cleanup">削除対象のフォルダーがありません</string>
+    <string name="starting_cleanup">不要なダウンロードの削除を開始</string>
     <string name="download_unread">未読をダウンロード</string>
     <string name="clear_filters">フィルターをクリア</string>
-    <string name="clean_up_downloaded_chapters">ダウンロードした章をクリーンアップ</string>
+    <string name="clean_up_downloaded_chapters">不要なダウンロードを削除</string>
     <string name="delete_downloaded_if_removed_online">ソースがオンラインの章を消去していた場合、ダウンロードした章を削除します</string>
     <string name="delete_removed_chapters">消去された章を削除</string>
     <string name="source_not_installed">ソースがインストールされていません</string>
@@ -574,7 +574,7 @@
     <string name="move_dynamic_to_bottom">折りたたまれた動的カテゴリーを一番下に移動</string>
     <string name="selection">選択</string>
     <string name="manage_whats_downloading">ダウンロードを管理する</string>
-    <string name="delete_unused_chapters">存在しないか、部分的にダウンロードされているか、既読の章のフォルダーを削除します</string>
+    <string name="delete_unused_chapters">対応する章が存在しないフォルダー、ダウンロードが途中の章のフォルダー、既読の章のフォルダーを削除します</string>
     <string name="pauses_reading_history">読書履歴を一時停止します</string>
     <string name="want_to_read">読みたい</string>
     <string name="must_be_in_library_to_edit">編集するには、項目をライブラリに追加してください</string>
@@ -629,7 +629,7 @@
     <string name="match_enabled_sources">有効化したソースにマッチ</string>
     <string name="match_pinned_sources">ピン留めしたソースにマッチ</string>
     <string name="to_show_again_setting_sources">この画面を再度表示するには、「設定 -&gt; ソース」に進んでください。</string>
-    <string name="automatic_can_still_switch">自動ページレイアウトを使用している場合でも、この設定を上書きせずに、読書中にレイアウトを切り替えることができます</string>
+    <string name="automatic_can_still_switch">自動設定を変更することなく、閲覧中にページレイアウトを一時的に切り替えられます</string>
     <string name="cutout_behavior_only_applies">カットアウト領域の動作は、特定のスケールタイプの縦向きモードでのみ適用されます</string>
     <string name="reset_all_chapters_for_this_">この %1$s のすべての章をリセットします</string>
     <string name="this_will_remove_the_read_date_for_x_question">「%1$s」の読書日時を本当に削除してもよろしいですか？</string>
@@ -644,7 +644,7 @@
     <string name="data_to_include_in_migration">移行に含めるデータ</string>
     <string name="search_parameter_eg">検索パラメータ（例：language:english）</string>
     <string name="include_extra_search_parameter">検索時に追加の検索パラメータを含める</string>
-    <string name="automatic_orientation">自動（向きに基づく）</string>
+    <string name="automatic_orientation">自動（画面の向きに応じて）</string>
     <string name="pad_cutout_areas">カットアウト領域を埋める</string>
     <string name="both_axes">両方の軸</string>
     <string name="vertically">垂直方向</string>
@@ -705,14 +705,14 @@
     <string name="certain_buttons_can_be_found">ここで無効にしたいくつかのボタンは他の場所で見つけることができます</string>
     <string name="start_past_cutout">カットアウト領域外から描画</string>
     <string name="migrating_to">移行先</string>
-    <string name="not_tracked">未追跡</string>
+    <string name="not_tracked">未同期</string>
     <string name="app_shortcuts">アプリショートカット</string>
     <string name="mark_range_as_unread">選択範囲の章を未読にする</string>
     <string name="mark_range_as_read">選択範囲の章を既読にする</string>
-    <string name="cancel_all_for_series">このシリーズのすべてをキャンセル</string>
+    <string name="cancel_all_for_series">この作品のダウンロードをすべてキャンセル</string>
     <string name="dark_theme">ダークテーマ</string>
     <string name="light_theme">ライトテーマ</string>
-    <string name="about_dont_kill_my_app">一部のメーカーは、バックグラウンドサービスを停止させる追加のアプリ制限を設けています。この問題を解決する方法については、こちらのウェブサイトに詳しい情報が掲載されています。</string>
+    <string name="about_dont_kill_my_app">一部のメーカーは、バックグラウンド サービスを停止させる追加のアプリ制限を設けています。この問題を解決する方法については、こちらのウェブサイトに詳しい情報が掲載されています。</string>
     <string name="force_download_cache_refresh_summary">ダウンロードキャッシュの再計算を強制的に行います。アプリ外にダウンロード内容に変更を行ってアプリに変更を反映してもらいたい場合は役に立ちます</string>
     <string name="warning">警告</string>
     <string name="orientation">画面向き</string>
@@ -831,8 +831,8 @@
     <string name="download_queue_size_warning">警告: 大量の一括ダウンロードにより、ソースは遅くなったり、Tachiyomiを接続禁止したりする恐れがあります。詳しくはタップでご覧ください。</string>
     <string name="save_chapters_as_cbz">CBZ アーカイブとして保存</string>
     <string name="lime_time">石灰の世代</string>
-    <string name="publishing_finished">完結済み</string>
-    <string name="cancelled">キャンセル済み</string>
+    <string name="publishing_finished">連載終了</string>
+    <string name="cancelled">連載中止</string>
     <string name="on_hiatus">休載中</string>
     <string name="tracking_info">一方同期の追跡サービスにある章の読書進捗を更新します。個別の項目の「同期」ボタンで追跡サービスを設定してください。</string>
     <string name="enhanced_services">高度なサービス</string>
@@ -852,13 +852,13 @@
     <string name="local_invalid_format">章フォーマットが無効です</string>
     <string name="order_by">並び順</string>
     <string name="navigate_pan">ページ内で移動</string>
-    <string name="pref_inverted_colors">反転配色</string>
-    <string name="empty_backup_error">バックアップできるライブラリ項目はありません</string>
+    <string name="pref_inverted_colors">色を反転</string>
+    <string name="empty_backup_error">バックアップするライブラリの作品がありません</string>
     <string name="move_series_to_top">シリーズをトップに移動</string>
     <string name="ascending">昇順</string>
     <string name="date">日付</string>
     <string name="descending">降順</string>
-    <string name="clear_database_source_item_count">データベース内に %1$d 件のライブラリにない項目があります</string>
+    <string name="clear_database_source_item_count">データベース内にライブラリ未登録の作品が %1$d 件あります</string>
     <string name="database_clean">データベースクリーンアップ</string>
     <string name="confirm_manga_add_duplicate">同じ名前で異なるソース（%1$s）の項目はすでにライブラリに存在します。
 \n
@@ -867,9 +867,9 @@
     <string name="cover_only_grid">表紙グリッド</string>
     <string name="notification_update_error">%1$d 件の更新が失敗しました</string>
     <string name="notification_update_skipped">%1$d 件の更新がスキップされました</string>
-    <string name="skipped_reason_completed">完結済みの為スキップしました</string>
-    <string name="skipped_reason_not_caught_up">未読の章がある為スキップしました</string>
-    <string name="skipped_reason_not_started">読了した章がない為スキップしました</string>
+    <string name="skipped_reason_completed">完結済みのためスキップしました</string>
+    <string name="skipped_reason_not_caught_up">未読の章があるためスキップしました</string>
+    <string name="skipped_reason_not_started">既読の章がないためスキップしました</string>
     <string name="pref_library_update_manga_restriction">タイトル更新のスキップ</string>
     <string name="pref_update_only_completely_read">未読の章あり</string>
     <string name="pref_update_only_non_completed">ステータスが「完結済み」</string>
@@ -896,7 +896,7 @@
     <string name="backup_info">バックアップの自動作成は強く推奨されます。ほかの場所にもコピーを保管してください。</string>
     <string name="pref_manage_notifications">通知設定</string>
     <string name="battery_not_low">バッテリー残量が低くない</string>
-    <string name="secure_screen_summary">セキュア画面は、アプリ切り替え時にアプリのコンテンツを非表示にし、スクリーンショットをブロックします</string>
+    <string name="secure_screen_summary">画面保護を有効にすると、アプリ切り替え時に画面の内容を非表示にし、スクリーンショットを禁止します</string>
     <plurals name="next_unread_chapters">
         <item quantity="other">次の未読の %d 章</item>
     </plurals>
@@ -905,7 +905,7 @@
     <string name="download_ahead_info">現在のと次の章は既にダウンロード済みの場合のみ、そしてライブラリの項目にのみ有効です</string>
     <string name="learn_why">原因を表示</string>
     <string name="pref_highest">最高</string>
-    <string name="pref_hide_threshold">メニューを自動非表示するスクロール量</string>
+    <string name="pref_hide_threshold">スクロール時にメニューを自動で非表示にする感度</string>
     <string name="pref_high">高い</string>
     <string name="pref_low">低い</string>
     <string name="pref_lowest">最低</string>
@@ -925,10 +925,10 @@
     <string name="user_agent_string">デフォルトのユーザーエージェント文字列</string>
     <string name="language_requires_app_restart">言語によっては、正しく表示するためにアプリの再起動が必要になる場合があります</string>
     <string name="loader_rar5_error">RARv5 形式はサポートされていません</string>
-    <string name="clear_db_exclude_read">既読の章がある項目を保留</string>
+    <string name="clear_db_exclude_read">既読の章がある作品を残す</string>
     <string name="all_read_manga">すべての既読のシリーズ</string>
     <string name="auto_download_while_reading">読書中に自動でダウンロード</string>
-    <string name="downloaded_chapters">ダウンロードした章の数</string>
+    <string name="downloaded_chapters">ダウンロード済みの章</string>
     <string name="statistics">統計情報</string>
     <string name="statistics_details">統計情報詳細</string>
     <string name="titles_in_library">書籍タイトル</string>
@@ -964,13 +964,13 @@
         <item quantity="other">%d 種類の言語</item>
     </plurals>
     <string name="read_duration_info">章の履歴に基づいた、ビューアで滞在した時間</string>
-    <string name="skipped_reason_not_always_update">シリーズは更新を必要としないため、スキップされました</string>
+    <string name="skipped_reason_not_always_update">作品の更新が不要なためスキップしました</string>
     <string name="error_user_agent_string_invalid">ユーザーエージェント文字列が無効です</string>
     <string name="popular">人気</string>
     <string name="skip_dupe_chapters">重複の章をスキップ</string>
     <string name="hide_in_library_items">ライブラリにある項目を非表示</string>
     <string name="allow_deleting_bookmarked_chapters">ブックマークした章の削除を許可</string>
-    <string name="appwidget_updates_description">最近更新されたライブラリの項目を見る</string>
+    <string name="appwidget_updates_description">最近更新されたライブラリの作品を表示</string>
     <string name="appwidget_unavailable_locked">アプリロックが有効になっている場合、ウィジェットは利用できません</string>
     <string name="failed_to_update_">%1$s を更新できませんでした</string>
     <string name="mean_tracking_score">平均追跡スコア</string>
@@ -992,7 +992,7 @@
     <string name="ext_installer_summary">拡張機能をユーザーの許可なしにインストールできるようにし、Android 12 以前のデバイスで自動更新を有効にします</string>
     <string name="apply">適用</string>
     <string name="pref_debug_info">デバッグ情報</string>
-    <string name="label_background_activity">バックグラウンドアクティビティ</string>
+    <string name="label_background_activity">バックグラウンド動作</string>
     <string name="share_cover">表紙を共有</string>
     <string name="save_pages_separately">ページを別々のフォルダに保存する</string>
     <string name="create_folders_by_manga_title">マンガのタイトルに合わせてフォルダを作成</string>
@@ -1020,13 +1020,13 @@
     <string name="search_fewer_than">未満</string>
     <string name="search_after">後</string>
     <string name="search_before">前</string>
-    <string name="pref_mark_duplicate_read_chapter_read">重複する既読章を既読としてマークする</string>
+    <string name="pref_mark_duplicate_read_chapter_read">既読の章と重複する章も既読にする</string>
     <string name="pref_mark_duplicate_read_chapter_read_existing">章の読了後</string>
     <string name="pref_mark_duplicate_read_chapter_read_new">新章取得後</string>
     <string name="duplicate_in_library">重複</string>
     <string name="extension_api_error">利用可能な拡張機能を取得できませんでした</string>
     <string name="extension_must_reinstall">更新するには、一度アンインストールしてから再インストールしてください。</string>
-    <string name="ext_revoke_trust">不明な拡張機能の信頼を取り消す</string>
+    <string name="ext_revoke_trust">手動で信頼した拡張機能の信頼をすべて取り消す</string>
     <string name="open_source_repo">ソースリポジトリを開く</string>
     <string name="action_add_repo_message">Tachiyomi に拡張機能ストアを追加します。これは拡張機能ストアのインデックスファイルの URL です</string>
     <plurals name="num_repos">
@@ -1050,7 +1050,7 @@
     <string name="render_description_images_summary">Markdown 形式の説明文に埋め込まれた画像を表示します</string>
     <string name="show_missing_chapters">欠落している章を表示</string>
     <string name="show_missing_chapters_summary">章一覧で欠落している章を示す区切り線を表示し、章数の横にサブタイトルを表示します</string>
-    <string name="firebase_summary">クラッシュログと分析データを送信していただくことで、問題の特定と修正、パフォーマンスの向上、そして今後のアップデートをお客様のニーズにより関連性の高いものにすることができます</string>
+    <string name="firebase_summary">クラッシュログと利用状況データを送信することで、問題の特定と修正、パフォーマンスの向上、ユーザーのニーズに合った今後のアップデートに役立ちます</string>
     <string name="enable_analytics">分析を許可</string>
     <string name="share_crash_logs">クラッシュログを共有</string>
     <string name="crash_screen_title">おっと！</string>
@@ -1064,7 +1064,7 @@
     <string name="vertical_seekbar_height">垂直バーの高さ</string>
     <string name="missing_chapters_count">%d 章不足しています</string>
     <string name="missing_chapters_range">不足している %1$s 章</string>
-    <string name="tracked_privately">非公開で追跡</string>
+    <string name="tracked_privately">非公開で登録済み</string>
     <string name="add_tracking_privately">追跡を非公開で追加</string>
     <string name="track_options">追跡オプション</string>
     <string name="render_description_images">説明文に画像を表示</string>
@@ -1076,4 +1076,5 @@
     <string name="finding_downloads">ダウンロードを検索中…</string>
     <string name="concurrent_page_downloads_summary">ソースごとに同時にダウンロードされるページ数</string>
     <string name="pinned_only">ピン留めのみ</string>
+    <string name="pref_incognito_mode_extension_summary">この拡張機能での閲覧履歴の記録を一時停止</string>
 </resources>
