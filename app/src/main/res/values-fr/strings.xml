@@ -1133,4 +1133,13 @@
     <string name="action_add_repo_message">Ajoutez des boutiques supplémentaires à Tachiyomi. Il doit s\'agir de l\'URL du fichier index de la boutique</string>
     <string name="extension_repos">Boutiques d\'extension</string>
     <string name="open_source_repo">dépôt Open source</string>
+    <string name="considering">Envisagé</string>
+    <string name="action_add_repo">Ajouter un dépôt</string>
+    <string name="error_repo_exists">Ce dépôt existe déjà !</string>
+    <string name="repo_cannot_be_blank">Le nom du dépôt ne peut pas être vide</string>
+    <string name="snack_repo_deleted">Dépôt supprimé</string>
+    <string name="invalid_repo_name">Nom de dépôt invalide</string>
+    <string name="error_repo_unreachable">Impossible d\'accéder à ce dépôt ou de l\'analyser</string>
+    <string name="confirm_repo_deletion">Supprimer le dépôt</string>
+    <string name="delete_repo_confirmation">Voulez-vous supprimer le dépôt « %s » ?</string>
 </resources>
