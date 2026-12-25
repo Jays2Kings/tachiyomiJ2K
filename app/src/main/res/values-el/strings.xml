@@ -102,9 +102,9 @@
     <string name="background_color">Χρώμα παρασκηνίου</string>
     <string name="white">Άσπρο</string>
     <string name="black">Μαύρο</string>
-    <string name="left_to_right_viewer">Αριστερά προς τα δεξιά</string>
-    <string name="right_to_left_viewer">Δεξιά προς τα αριστερά</string>
-    <string name="vertical_viewer">Κάθετα</string>
+    <string name="left_to_right_viewer">Ανά σελίδα (από αριστερά προς τα δεξιά)</string>
+    <string name="right_to_left_viewer">Ανά σελίδα (από δεξιά προς τα αριστερά)</string>
+    <string name="vertical_viewer">Ανά σελίδα (κάθετα)</string>
     <string name="webtoon">Webtoon</string>
     <string name="scale_type">Διάσταση κλίμακας</string>
     <string name="fit_screen">Προσαρμογή στην οθόνη</string>
@@ -272,7 +272,7 @@
     <string name="dodge_lighten">Dodge / Φώτισε</string>
     <string name="burn_darken">Burn / Σκουραίωσε</string>
     <string name="skip_filtered_chapters">Παράλειψη φιλτραρισμένων κεφαλαίων</string>
-    <string name="continuous_vertical">Συνεχής κατακόρυφος</string>
+    <string name="continuous_vertical">Μακριά λωρίδα με κενά</string>
     <string name="paged">Σελιδοποίηση</string>
     <string name="please_update_webview">Παρακαλώ ενημερώστε την εφαρμογή WebView για καλύτερη συμβατότητα</string>
     <string name="always">Πάντα</string>
@@ -521,7 +521,7 @@
     <string name="delete_all_covers__not_in_library_used_">Διαγραφή όλων των εξώφυλλων που έχουν αποθηκευτεί προσωρινά και δε βρίσκονται στη βιβλιοθήκη σας
 \nΑυτήν τη στιγμή χρησιμοποιούνται: %1$s</string>
     <string name="clear_cached_covers_non_library">Εκκαθάριση προσωρινά αποθηκευμένων εξώφυλλων που δε βρίσκονται στη βιβλιοθήκη</string>
-    <string name="delete_old_covers_in_library_used_">Διαγραφή παλιών και αχρησιμοποίητων αποθηκευμένων εξώφυλλων σειρών στη βιβλιοθήκη σας που έχουν ενημερωθεί. \nΧρησιμοποιούνται επί του παρόντος: \n%1$s</string>
+    <string name="delete_old_covers_in_library_used_">Διαγραφή παλιών και αχρησιμοποίητων εξωφύλλων από την προσωρινή μνήμη για τίτλους της βιβλιοθήκης σας που έχουν ενημερωθεί.\nΤρέχουσα χρήση: %1$s</string>
     <string name="clean_up_cached_covers">Καθαρισμός προσωρινά αποθηκευμένων εξώφυλλων</string>
     <plurals name="cleanup_done">
         <item quantity="one">Ο καθαρισμός ολοκληρώθηκε. Αφαιρέθηκε %d φάκελος</item>
@@ -641,7 +641,7 @@
     </plurals>
     <string name="automatic_orientation">Αυτόματη (βάση προσανατολισμού)</string>
     <string name="page_layout">Διάταξη σελίδας</string>
-    <string name="cutout_behavior_only_applies">Η συμπεριφορά της περιοχής αποκοπής ισχύει μόνο σε λειτουργία πορτραίτου με ορισμένους τύπους κλίμακας</string>
+    <string name="cutout_behavior_only_applies">Η συμπεριφορά της περιοχής εγκοπής ισχύει μόνο σε κατακόρυφη λειτουργία</string>
     <string name="ignore_cutout_areas">Παράβλεψη περιοχών αποκοπής</string>
     <string name="start_past_cutout">Έναρξη μετά την αποκοπή</string>
     <string name="pad_cutout_areas">Γέμισμα περιοχής αποκοπής</string>
@@ -657,7 +657,7 @@
     <string name="smart_by_theme">Έξυπνο (ανά θέμα)</string>
     <string name="smart_by_page">Έξυπνο (ανά σελίδα)</string>
     <string name="remove_crop">Κατάργηση περικοπής</string>
-    <string name="crop_borders_webtoon">Περικοπή περιγράμματος (Webtoon)</string>
+    <string name="crop_borders_webtoon">Περικοπή περιθωρίων (Μακριά λωρίδα)</string>
     <string name="crop_borders_paged">Περικοπή περιγράμματος (Paged)</string>
     <string name="invert_double_pages">Αναστροφή διπλών σελίδων</string>
     <string name="amount_of_pages_to_preload">Το πλήθος των σελίδων που θα προφορτωθούν κατά την ανάγνωση. Υψηλότερες τιμές θα έχουν ως αποτέλεσμα μια ομαλότερη εμπειρία ανάγνωσης, με κόστος την υψηλότερη χρήση της προσωρινής μνήμης και του δικτύου.</string>
@@ -924,7 +924,7 @@
     <string name="clear_history_completed">Το ιστορικό διαγράφηκε</string>
     <string name="clear_history_confirmation">Είστε σίγουροι; Όλο το ιστορικό θα χαθεί.</string>
     <string name="backup_restore_invalid_uri">Σφάλμα: κενό URI</string>
-    <string name="backup_info">Συνιστάται ιδιαίτερα η δημιουργία αυτόματων αντιγράφων ασφαλείας. Θα πρέπει να διατηρείτε αντίγραφα και σε άλλα μέρη.</string>
+    <string name="backup_info">Συνιστάται θερμά η δημιουργία αυτόματων αντιγράφων ασφαλείας. Θα πρέπει να διατηρείτε αντίγραφα και σε άλλες τοποθεσίες. Τα αντίγραφα ασφαλείας ενδέχεται να περιέχουν ευαίσθητα δεδομένα, συμπεριλαμβανομένων τυχόν αποθηκευμένων κωδικών πρόσβασης· να είστε προσεκτικοί εάν τα κοινοποιείτε.</string>
     <string name="battery_not_low">Η μπαταρία δεν είναι χαμηλή</string>
     <string name="pref_manage_notifications">Διαχείριση ειδοποιήσεων</string>
     <plurals name="next_unread_chapters">
@@ -1039,8 +1039,8 @@
     <string name="action_add_repo_message">Προσθέστε επιπλέον αποθετήρια στο Tachiyomi. Αυτό θα πρέπει να είναι ένα URL που τελειώνει με \"index.min.json\"</string>
     <string name="extension_repos">Αποθετήρια επεκτάσεων</string>
     <plurals name="num_repos">
-        <item quantity="one">%d αποθετήριο</item>
-        <item quantity="other">%d αποθετήρια</item>
+        <item quantity="one">%d κατάστημα</item>
+        <item quantity="other">%d καταστήματα</item>
     </plurals>
     <string name="error_repo_exists">Αυτό το αποθετήριο υπάρχει ήδη!</string>
     <string name="repo_cannot_be_blank">Το όνομα αποθετηρίου δεν μπορεί να είναι κενό</string>
@@ -1049,4 +1049,7 @@
     <string name="confirm_repo_deletion">Διαγραφή αποθετηρίου</string>
     <string name="url_not_set_click_again">Το URL αποθετηρίου δεν έχει οριστεί, παρακαλούμε επεξεργαστείτε το URL</string>
     <string name="delete_repo_confirmation">Θέλετε να διαγράψετε το αποθετήριο \"%s\";</string>
+    <string name="considering">Αναλογώς</string>
+    <string name="tracked_privately">Παρακολουθείται ιδιωτικά</string>
+    <string name="crash_screen_title">Ουπς!</string>
 </resources>
