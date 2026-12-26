@@ -1151,4 +1151,7 @@
         <item quantity="many">Faltan %d capítulos</item>
         <item quantity="other">Faltan %d capítulos</item>
     </plurals>
+    <string name="e_ink">Tinta electrónica</string>
+    <string name="flash_page_on_change">Flash al cambiar de página</string>
+    <string name="flash_duration">Duración del parpadeo</string>
 </resources>
