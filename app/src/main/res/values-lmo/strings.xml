@@ -1,3 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="name">Nom</string>
+    <string name="categories">Categorie</string>
+    <string name="chapters">Capitoi</string>
+    <string name="history">Storia</string>
+    <string name="cancel_all_for_series">Scassa tuscoss su qella serie qì</string>
 </resources>
